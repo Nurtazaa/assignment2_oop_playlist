@@ -25,4 +25,3 @@ java -cp out LabTests
 
 - Tool: Gemini.
 - Purpose and parts of code: Used to draft initial class skeletons, expand LabTests to 12 checks (normal, boundary, invalid, and defensive copy), and verify README structure against the assignment rubric; compilation, execution, screenshots, and final repository setup were done locally.
-- IDE AI completion: Turned off before defense.
